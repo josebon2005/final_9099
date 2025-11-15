@@ -1,0 +1,20 @@
+/*el fondo de la pagina debe ser de un tono claro, el botón debe tener color de fondo azul, texto de color blanco, un pequeño borde redondeado
+y un efecto de sombra al pasar el cursor sobre él. Además, el texto del botón debe estar en mayúsculas y tener un tamaño de fuente adecuado para que sea legible.*/
+body {
+    background-color: #f9f9f9; /* tono claro */
+    font-family: Arial, sans-serif;
+}
+button {
+    background-color: #007BFF; /* color de fondo azul */
+    color: #FFFFFF; /* texto de color blanco */
+    border: none;
+    border-radius: 5px; /* borde redondeado */
+    padding: 10px 20px;
+    font-size: 16px; /* tamaño de fuente legible */
+    text-transform: uppercase; /* texto en mayúsculas */
+    cursor: pointer;
+    transition: box-shadow 0.3s ease; /* transición para el efecto de sombra */
+}
+button:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* efecto de sombra al pasar el cursor */
+}
