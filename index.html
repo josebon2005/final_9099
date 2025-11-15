@@ -1,22 +1,31 @@
 <!--debe tener un titulo principal, debe tener un campo de texto para ingresar el nombre del cliente, un campo numerico para ingresar el precio unitario, un campo numerico para ingresar la cantidad, un botón con el texto:Calcular total y un área de resultado donde se muestre un mensaje con el total -->
+<!-- ...existing code... -->
+<!-- ...existing code... -->
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora simple de total a pagar</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-        }
-        label, input, button {
-            display: block;
-            margin: 10px 0;
-        }
-        #resultado {
-            margin-top: 20px;
-            font-weight: bold;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
+<body>
+    <h1>Calculadora de Total a Pagar</h1>
+
+    <label for="cliente">Nombre del cliente:</label>
+    <input id="cliente" type="text" placeholder="Ingrese el nombre">
+
+    <label for="precio">Precio unitario:</label>
+    <input id="precio" type="number" step="0.01" min="0" placeholder="0.00">
+
+    <label for="cantidad">Cantidad:</label>
+    <input id="cantidad" type="number" step="1" min="0" placeholder="0">
+
+    <button id="calcular">Calcular total</button>
+
+    <div id="resultado" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!-- ...existing code... -->

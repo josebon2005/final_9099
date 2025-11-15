@@ -1,18 +1,25 @@
 //al hacer clic rn Calcular total, debe leer el nombre del cliente, el precio unitario y la cantidad, debe calcular el total, debe mostrar en pantalla un mensaje: Mengano - Total a pagar: Q150.00, si el usuario no ingresa la cantidad o el precio, debe mostrar un mensaje de error que diga "Por favor ingresa el precio y cantidad validos"
-document.getElementById('calcularBtn').addEventListener('click', function() {
-    // Obtener los valores de los campos de entrada
-    const nombreCliente = document.getElementById('nombreCliente').value;
-    const precioUnitario = parseFloat(document.getElementById('precioUnitario').value);
-    const cantidad = parseInt(document.getElementById('cantidad').value);   
-    });
+// ...existing code...
+// Al hacer clic en "Calcular total" lee los campos, valida y muestra el resultado en #resultado
+document.addEventListener('DOMContentLoaded', () => {
+    const cliente = document.getElementById('cliente');
+    const precio = document.getElementById('precio');
+    const cantidad = document.getElementById('cantidad');
+    const btn = document.getElementById('calcular');
+    const resultado = document.getElementById('resultado');
 
-    // Validar que el precio y la cantidad sean números válidos
-    if (isNaN(precioUnitario) || isNaN(cantidad) || precioUnitario <= 0 || cantidad <= 0) {
-        alert("Por favor ingresa el precio y cantidad validos");
-        return;
-    }
-    // Calcular el total a pagar
-    const totalPagar = precioUnitario * cantidad;
-    // Mostrar el mensaje con el total a pagar
-    alert(`${nombreCliente} - Total a pagar: Q${totalPagar.toFixed(2)}`);
-;
+    btn.addEventListener('click', () => {
+        const nombre = (cliente.value.trim()) || 'Cliente';
+        const p = parseFloat(precio.value);
+        const q = parseFloat(cantidad.value);
+
+        if (isNaN(p) || isNaN(q) || p <= 0 || q <= 0) {
+            resultado.textContent = 'Por favor ingresa el precio y cantidad validos';
+            return;
+        }
+
+        const total = p * q;
+        resultado.textContent = `${nombre} - Total a pagar: Q${total.toFixed(2)}`;
+    });
+});
+// ...existing code...

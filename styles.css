@@ -1,9 +1,39 @@
 /*el fondo de la pagina debe ser de un tono claro, el botón debe tener color de fondo azul, texto de color blanco, un pequeño borde redondeado
 y un efecto de sombra al pasar el cursor sobre él. Además, el texto del botón debe estar en mayúsculas y tener un tamaño de fuente adecuado para que sea legible.*/
+/* ...existing code... */
+/* Estilos generales */
 body {
     background-color: #f9f9f9; /* tono claro */
     font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #222;
 }
+
+/* Contenedor para centrar y limitar ancho */
+.container {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Etiquetas e inputs */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Botón principal */
 button {
     background-color: #007BFF; /* color de fondo azul */
     color: #FFFFFF; /* texto de color blanco */
@@ -13,8 +43,34 @@ button {
     font-size: 16px; /* tamaño de fuente legible */
     text-transform: uppercase; /* texto en mayúsculas */
     cursor: pointer;
-    transition: box-shadow 0.3s ease; /* transición para el efecto de sombra */
+    transition: box-shadow 0.2s ease, transform 0.08s ease;
+    margin-top: 12px;
 }
+
+/* Hover y foco accesible */
 button:hover {
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* efecto de sombra al pasar el cursor */
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18); /* efecto de sombra al pasar el cursor */
 }
+button:active {
+    transform: translateY(1px);
+}
+button:focus {
+    outline: 3px solid rgba(0,123,255,0.25);
+    outline-offset: 2px;
+}
+
+/* Resultado */
+#resultado {
+    margin-top: 16px;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* Pequeñas mejoras responsivas */
+@media (max-width: 480px) {
+    button { width: 100%; }
+}
+/* ...existing code... */
