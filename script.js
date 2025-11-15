@@ -1,5 +1,5 @@
 //al hacer clic rn Calcular total, debe leer el nombre del cliente, el precio unitario y la cantidad, debe calcular el total, debe mostrar en pantalla un mensaje: Mengano - Total a pagar: Q150.00, si el usuario no ingresa la cantidad o el precio, debe mostrar un mensaje de error que diga "Por favor ingresa el precio y cantidad validos"
-// ...existing code...
+
 // Al hacer clic en "Calcular total" lee los campos, valida y muestra el resultado en #resultado
 document.addEventListener('DOMContentLoaded', () => {
     const cliente = document.getElementById('cliente');
@@ -22,4 +22,3 @@ document.addEventListener('DOMContentLoaded', () => {
         resultado.textContent = `${nombre} - Total a pagar: Q${total.toFixed(2)}`;
     });
 });
-// ...existing code...

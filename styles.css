@@ -1,13 +1,12 @@
 /*el fondo de la pagina debe ser de un tono claro, el botón debe tener color de fondo azul, texto de color blanco, un pequeño borde redondeado
 y un efecto de sombra al pasar el cursor sobre él. Además, el texto del botón debe estar en mayúsculas y tener un tamaño de fuente adecuado para que sea legible.*/
-/* ...existing code... */
-/* Estilos generales */
+
 body {
-    background-color: #f9f9f9; /* tono claro */
+    background-color: #c2e6ff; /* azul un poco más fuerte */
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 20px;
-    color: #222;
+    color: #ffffff; /* texto en blanco */
 }
 
 /* Contenedor para centrar y limitar ancho */
@@ -16,11 +15,38 @@ body {
     margin: 0 auto;
 }
 
+/* Outline negro detrás del texto blanco (simula un marco) */
+.text-outline {
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+/* Encabezado con marco negro semitransparente */
+h1 {
+    display: inline-block;
+    background: rgba(0,0,0,0.45); /* marco negro detrás del título */
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #fff;
+    margin: 0 0 16px 0;
+    font-size: 1.6rem;
+}
+
 /* Etiquetas e inputs */
 label {
     display: block;
     margin-top: 12px;
     font-weight: 600;
+    color: inherit; /* hereda texto blanco */
+    /* aplicar contorno negro al texto */
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
 }
 input[type="text"],
 input[type="number"] {
@@ -31,6 +57,8 @@ input[type="number"] {
     border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 14px;
+    background: #ffffff; /* inputs claros para legibilidad */
+    color: #222; /* texto oscuro dentro de inputs */
 }
 
 /* Botón principal */
@@ -45,6 +73,12 @@ button {
     cursor: pointer;
     transition: box-shadow 0.2s ease, transform 0.08s ease;
     margin-top: 12px;
+    /* contorno negro en el texto del botón */
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
 }
 
 /* Hover y foco accesible */
@@ -59,18 +93,138 @@ button:focus {
     outline-offset: 2px;
 }
 
-/* Resultado */
+/* Resultado con marco negro detrás y texto blanco con contorno */
 #resultado {
     margin-top: 16px;
     padding: 10px;
-    background: #ffffff;
-    border: 1px solid #e6e6e6;
+    background: rgba(0,0,0,0.55); /* marco negro semitransparente detrás del texto */
+    border: 1px solid #000;
     border-radius: 6px;
     font-weight: 600;
+    color: #ffffff;
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
 }
 
 /* Pequeñas mejoras responsivas */
 @media (max-width: 480px) {
     button { width: 100%; }
 }
-/* ...existing code... */
+
+```// filepath: c:\Users\josec\OneDrive\Escritorio\parcial\styles.css
+/* Estilos generales */
+body {
+    background-color: #c2e6ff; /* azul un poco más fuerte */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #ffffff; /* texto en blanco */
+}
+
+/* Contenedor para centrar y limitar ancho */
+.container {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Outline negro detrás del texto blanco (simula un marco) */
+.text-outline {
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+/* Encabezado con marco negro semitransparente */
+h1 {
+    display: inline-block;
+    background: rgba(0,0,0,0.45); /* marco negro detrás del título */
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #fff;
+    margin: 0 0 16px 0;
+    font-size: 1.6rem;
+}
+
+/* Etiquetas e inputs */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    color: inherit; /* hereda texto blanco */
+    /* aplicar contorno negro al texto */
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    background: #ffffff; /* inputs claros para legibilidad */
+    color: #222; /* texto oscuro dentro de inputs */
+}
+
+/* Botón principal */
+button {
+    background-color: #007BFF; /* color de fondo azul */
+    color: #FFFFFF; /* texto de color blanco */
+    border: none;
+    border-radius: 5px; /* borde redondeado */
+    padding: 10px 20px;
+    font-size: 16px; /* tamaño de fuente legible */
+    text-transform: uppercase; /* texto en mayúsculas */
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.08s ease;
+    margin-top: 12px;
+    /* contorno negro en el texto del botón */
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+/* Hover y foco accesible */
+button:hover {
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18); /* efecto de sombra al pasar el cursor */
+}
+button:active {
+    transform: translateY(1px);
+}
+button:focus {
+    outline: 3px solid rgba(0,123,255,0.25);
+    outline-offset: 2px;
+}
+
+/* Resultado con marco negro detrás y texto blanco con contorno */
+#resultado {
+    margin-top: 16px;
+    padding: 10px;
+    background: rgba(0,0,0,0.55); /* marco negro semitransparente detrás del texto */
+    border: 1px solid #000;
+    border-radius: 6px;
+    font-weight: 600;
+    color: #ffffff;
+    text-shadow:
+        -1px -1px 0 #000,
+         1px -1px 0 #000,
+        -1px  1px 0 #000,
+         1px  1px 0 #000;
+}
+
+/* Pequeñas mejoras responsivas */
+@media (max-width: 480px) {
+    button { width: 100%; }
+}
